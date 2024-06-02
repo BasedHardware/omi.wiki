@@ -1,3 +1,11 @@
+---
+layout: default
+title: Getting Started
+nav_order: 1
+---
+
+# Getting Started
+
 Follow these steps to get started with your Friend.
 
 ### Install the app
